@@ -1,0 +1,18 @@
+# trailmur.app, built by GitHub Pages from the root of this repository.
+title: Trailmur
+url: https://trailmur.app
+lang: en
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# The data repository's own files stay out of the site.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - Rakefile
+  - mise.toml
+  - test/
+  - vendor/

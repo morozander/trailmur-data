@@ -1,0 +1,29 @@
+name: site
+
+# Builds trailmur.app exactly as GitHub Pages does (the github-pages gem set),
+# then checks the built pages against the landing page rules (part L).
+# The repository is public, so Actions minutes are free: run on every push
+# and pull request.
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: site-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3"
+          bundler-cache: true
+      - name: Build and check the site
+        run: bundle exec rake
