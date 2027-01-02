@@ -1,0 +1,68 @@
+# English copy of the landing page (part L, decision 11). Written in English,
+# not translated; the Ukrainian file is written in Ukrainian.
+nav:
+  home_label: Trailmur home
+hero:
+  tagline: A quiet voice for the whole hiking day
+  intro: Load a GPX, press Start day and put the phone in your pocket. Trailmur speaks only when there is something worth saying, and answers when you ask.
+  play_soon: Coming to
+  play_store: Google Play
+  facts: Free · Android · English and Ukrainian · No account
+how:
+  kicker: How it works
+  title: Three steps, then the phone stays in your pocket
+  steps:
+    - title: Load your route
+      text: Share a GPX file from any app, or pick one on the phone. Tracks and points both work.
+    - title: Press Start day
+      text: Trailmur checks GPS, the voice and the forecast, says the weather once, then goes quiet.
+    - title: Pocket the phone
+      text: Screen off. It speaks up when there is something worth saying, and answers from the lock screen.
+says:
+  kicker: What it says
+  title: It speaks only when it matters
+  announcements:
+    - title: Point ahead
+      text: 300 m before it, measured along your track
+    - title: Off route
+      text: When you leave the track, and when you are back
+    - title: Trail ahead
+      text: When you are off trail and a path is close
+    - title: Next water
+      text: The next mapped spring or stream along the way
+    - title: Sunset
+      text: 3 hours and 1 hour before
+    - title: Weather
+      text: 2 hours before rain, thunder or strong wind
+    - title: GPS lost and back
+      text: So silence never means a dead signal
+    - title: Still with you
+      text: A soft hourly tone that says it is alive
+  ask_title: Ask from the lock screen
+  questions:
+    - title: Where am I?
+      text: "“You are 500 metres west of the peak, and 1 kilometre north-east of the village.”"
+    - title: What’s ahead?
+      text: Distance walked, the next point, the next water and time to sunset.
+    - title: Mute
+      text: Silence until you press Unmute. The questions still answer.
+  switches: Every announcement has its own switch, and at most one number to change.
+principles:
+  kicker: Principles
+  title: Honest by design
+  items:
+    - title: No account
+      text: Nothing to sign up for. Your walk stays on your phone.
+    - title: No ads
+      text: Nothing here earns from your screen time.
+    - title: No map
+      text: Other apps do maps well. Trailmur keeps your eyes on the trail.
+    - title: Offline
+      text: Only the weather and Region downloads use the internet.
+disclaimer:
+  title: Before you go
+  text: Trailmur is an assistant, not a navigation or rescue device. Map data, GPS and springs can all be wrong. In an emergency, call your local emergency number (112 in Europe).
+footer:
+  privacy: Privacy policy
+  data: Map data on GitHub
+  credits: Map data © OpenStreetMap contributors, ODbL. Weather data by Open-Meteo.com, CC BY 4.0.

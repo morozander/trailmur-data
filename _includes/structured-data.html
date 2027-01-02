@@ -1,0 +1,17 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Trailmur",
+  "operatingSystem": "Android",
+  "applicationCategory": "TravelApplication",
+  "inLanguage": {{ page.lang | jsonify }},
+  "description": {{ page.description | jsonify }},
+  "url": {{ page.url | absolute_url | jsonify }},
+  "image": {{ page.image | absolute_url | jsonify }},
+  {%- if site.play_url %}
+  "downloadUrl": {{ site.play_url | jsonify }},
+  {%- endif %}
+  "offers": { "@type": "Offer", "price": 0, "priceCurrency": "USD" }
+}
+</script>

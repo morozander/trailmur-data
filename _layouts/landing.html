@@ -1,0 +1,105 @@
+{%- assign t = site.data.i18n[page.lang] -%}
+<!DOCTYPE html>
+<html lang="{{ page.lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f4f2ec" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#16211b" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="{{ '/assets/img/mark.svg' | relative_url }}" type="image/svg+xml">
+<link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+{% seo %}
+{% include structured-data.html %}
+</head>
+<body>
+<header class="nav wrap">
+  <a class="brand" href="{{ page.url | relative_url }}" aria-label="{{ t.nav.home_label }}">
+    <img src="{{ '/assets/img/mark.svg' | relative_url }}" alt="" width="32" height="32">
+    <span>Trailmur</span>
+  </a>
+</header>
+
+<main>
+  <section class="hero wrap">
+    <div class="hero-text">
+      <h1 class="name">Trailmur</h1>
+      <p class="tagline">{{ t.hero.tagline }}</p>
+      <p class="intro">{{ t.hero.intro }}</p>
+      {%- if site.play_url %}
+      <a class="play" href="{{ site.play_url }}"><span class="play-small">{{ t.hero.play_soon }}</span> <span class="play-big">{{ t.hero.play_store }}</span></a>
+      {%- else %}
+      <p class="play"><span class="play-small">{{ t.hero.play_soon }}</span> <span class="play-big">{{ t.hero.play_store }}</span></p>
+      {%- endif %}
+      <p class="facts">{{ t.hero.facts }}</p>
+    </div>
+  </section>
+
+  <section class="band band-surface" aria-labelledby="how">
+    <div class="wrap">
+      <p class="kicker">{{ t.how.kicker }}</p>
+      <h2 id="how">{{ t.how.title }}</h2>
+      <ol class="steps">
+        {%- for step in t.how.steps %}
+        <li class="card">
+          <span class="step-number" aria-hidden="true">{{ forloop.index }}</span>
+          <h3>{{ step.title }}</h3>
+          <p>{{ step.text }}</p>
+        </li>
+        {%- endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section class="band" aria-labelledby="says">
+    <div class="wrap">
+      <p class="kicker">{{ t.says.kicker }}</p>
+      <h2 id="says">{{ t.says.title }}</h2>
+      <div class="says">
+        <ul class="announcements">
+          {%- for a in t.says.announcements %}
+          <li><strong>{{ a.title }}</strong><span>{{ a.text }}</span></li>
+          {%- endfor %}
+        </ul>
+        <div class="questions">
+          <h3 class="kicker">{{ t.says.ask_title }}</h3>
+          {%- for q in t.says.questions %}
+          <div class="question"><strong>{{ q.title }}</strong><span>{{ q.text }}</span></div>
+          {%- endfor %}
+        </div>
+      </div>
+      <p class="note">{{ t.says.switches }}</p>
+    </div>
+  </section>
+
+  <section class="band band-surface" aria-labelledby="principles">
+    <div class="wrap">
+      <p class="kicker">{{ t.principles.kicker }}</p>
+      <h2 id="principles">{{ t.principles.title }}</h2>
+      <ul class="principles">
+        {%- for p in t.principles.items %}
+        <li class="card card-outline"><h3>{{ p.title }}</h3><p>{{ p.text }}</p></li>
+        {%- endfor %}
+      </ul>
+      <aside class="disclaimer" aria-labelledby="disclaimer">
+        <h2 id="disclaimer">{{ t.disclaimer.title }}</h2>
+        <p>{{ t.disclaimer.text }}</p>
+      </aside>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <div class="footer-row">
+      <span class="footer-name">Trailmur</span>
+      <ul class="footer-links">
+        <li><a href="{{ '/privacy/' | relative_url }}">{{ t.footer.privacy }}</a></li>
+        <li><a href="mailto:hello@trailmur.app">hello@trailmur.app</a></li>
+        <li><a href="https://github.com/morozander/trailmur-data">{{ t.footer.data }}</a></li>
+      </ul>
+    </div>
+    <p class="credits">{{ t.footer.credits }}</p>
+  </div>
+</footer>
+</body>
+</html>

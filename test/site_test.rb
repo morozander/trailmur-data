@@ -25,12 +25,3 @@ class SiteTest < Minitest::Test
   end
 end
 
-class PlaceholderHomeTest < Minitest::Test
-  # Until the landing page (ticket 02) replaces it, the root must not 404
-  # now that the README is out of the site, and must stay out of search.
-  def test_root_answers_with_a_page_kept_out_of_search
-    page = BuiltSite.page("/")
-    assert_includes page.at_css('meta[name="robots"]')&.[]("content").to_s, "noindex"
-    assert_includes page.text, "Trailmur"
-  end
-end
