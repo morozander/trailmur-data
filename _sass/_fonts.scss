@@ -1,0 +1,20 @@
+// Fixel by MacPaw, SIL Open Font License 1.1 (assets/fonts/OFL.txt).
+@mixin face($family, $file, $weight) {
+  @font-face {
+    font-family: $family;
+    src: url("/assets/fonts/#{$file}.woff2") format("woff2");
+    font-weight: $weight;
+    font-style: normal;
+    font-display: swap;
+  }
+}
+@include face("Fixel Display", "FixelDisplay-Medium", 500);
+@include face("Fixel Display", "FixelDisplay-SemiBold", 600);
+@include face("Fixel Display", "FixelDisplay-Bold", 700);
+@include face("Fixel Text", "FixelText-Regular", 400);
+@include face("Fixel Text", "FixelText-Medium", 500);
+@include face("Fixel Text", "FixelText-SemiBold", 600);
+
+$system: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$display: "Fixel Display", $system;
+$text: "Fixel Text", $system;

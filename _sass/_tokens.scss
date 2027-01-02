@@ -1,0 +1,35 @@
+// The app's Trailmur palette (styleguide Color.kt, Figma "Plai color").
+:root {
+  --bg: #f4f2ec;
+  --surface: #ffffff;
+  --surface-variant: #e9e6dd;
+  --primary: #2f5d46;
+  --on-primary: #ffffff;
+  --primary-container: #d3e8da;
+  --on-primary-container: #0f2e1f;
+  --text: #1b1f1c;
+  --text-muted: #5c645e;
+  --outline: #d6d2c7;
+  --warning: #9a5b00;
+  --warning-container: #fbe7c6;
+  --night: #16211b;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16211b;
+    --surface: #1d2a23;
+    --surface-variant: #25342c;
+    --primary: #a9d3b8;
+    --on-primary: #0f2e1f;
+    --primary-container: #2f5d46;
+    --on-primary-container: #d3e8da;
+    --text: #e6e9e3;
+    --text-muted: #a3ada3;
+    --outline: #34443a;
+    --warning: #f3c27a;
+    --warning-container: #3a2a10;
+    --night: #0e1612;
+  }
+}

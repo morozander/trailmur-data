@@ -1,0 +1,28 @@
+# trailmur.app, built by GitHub Pages from the root of this repository.
+title: Trailmur
+url: https://trailmur.app
+lang: en
+locale: en_GB
+logo: /assets/img/mark.svg
+
+# Set once the Play listing is public (part L, decision 4); until then the hero
+# shows "Coming to Google Play" and nothing links to Play.
+play_url:
+
+sass:
+  style: compressed
+
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+# The data repository's own files stay out of the site.
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - Rakefile
+  - mise.toml
+  - test/
+  - vendor/
+  - .github/
